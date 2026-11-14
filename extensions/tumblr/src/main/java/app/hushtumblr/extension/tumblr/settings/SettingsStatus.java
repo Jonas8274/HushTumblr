@@ -1,0 +1,156 @@
+/*
+ * Forked from https://github.com/SysAdminDoc/HushPinterest at debdac4 (GPL-3.0),
+ * modified for HushTumblr (Tumblr), 2026.
+ *
+ * Forked from https://github.com/SysAdminDoc/HushTelegram at 8c54a1d (GPL-3.0),
+ * modified for HushPinterest (Pinterest), 2026.
+ *
+ * Forked from https://github.com/SysAdminDoc/HushThreads at b141524 (GPL-3.0),
+ * modified for HushTelegram (Telegram), 2026.
+ *
+ * Forked from https://github.com/SysAdminDoc/Hushfacebook at c15d4f79 (GPL-3.0),
+ * modified for HushThreads (Threads), 2026.
+ *
+ * Copyright 2026 Hushfacebook contributors
+ * https://github.com/SysAdminDoc/Hushfacebook
+ *
+ * Built on SysAdminDoc/hushfeed (GPL-3.0).
+ */
+package app.hushtumblr.extension.tumblr.settings;
+
+/**
+ * Which patches and individual targets this build carries.
+ *
+ * <p>Every method answers false here. A patch that adds a feature rewrites its method to answer
+ * true, so the settings screen offers only the switches this APK backs and the diagnostic report
+ * lists only the patches it carries. Target flags are set only after their hook was inserted.
+ * These are build facts, not preferences: Pause, switch changes and settings imports don't alter
+ * them.
+ */
+@SuppressWarnings({"unused", "SameReturnValue"})
+public final class SettingsStatus {
+    public static boolean showMutualMarkers() { return false; }
+    public static boolean primaryBlogMutuals() { return false; }
+    public static boolean revealAllowedMatureContent() { return false; }
+    public static boolean accountSafeMatureReveal() { return false; }
+    public static boolean muteRootPosts() { return false; }
+    public static boolean rootPostMutes() { return false; }
+    public static boolean visibleAltText() { return false; }
+    public static boolean photoAltTextCaptions() { return false; }
+    public static boolean galleryAltTextCaptions() { return false; }
+    public static boolean shareVideoLinks() { return false; }
+    public static boolean sharperImages() { return false; }
+    public static boolean imageSizes() { return false; }
+    public static boolean collapseLongPosts() { return false; }
+    public static boolean longPostRows() { return false; }
+    public static boolean longTrailRows() { return false; }
+    public static boolean longPostExpand() { return false; }
+    public static boolean videoLinkPress() { return false; }
+    public static boolean showPostTimestamps() { return false; }
+    public static boolean nativePostTimestamps() { return false; }
+    public static boolean filterActivityNotifications() { return false; }
+    public static boolean activityNotificationList() { return false; }
+    private SettingsStatus() {
+    }
+
+    public static boolean hideAds() { return false; }
+    public static boolean timelineAds() { return false; }
+    public static boolean paidPostHeader() { return false; }
+    public static boolean adSdkStartup() { return false; }
+    public static boolean exploreHeaderAd() { return false; }
+    public static boolean disableAnalytics() { return false; }
+    public static boolean hideAdvertisingId() { return false; }
+    public static boolean advertisingId() { return false; }
+    public static boolean sanitizeSharingLinks() { return false; }
+    public static boolean shareLinkTag() { return false; }
+    public static boolean removeAdTrackingPermissions() { return false; }
+    public static boolean spoofSignature() { return false; }
+    public static boolean analyticsFlags() { return false; }
+    public static boolean liveRampStartup() { return false; }
+    public static boolean crashReports() { return false; }
+    public static boolean hideAdFreeBanner() { return false; }
+    public static boolean adFreeBannerFlags() { return false; }
+    public static boolean hideTumblrTv() { return false; }
+    public static boolean tumblrTvFlags() { return false; }
+    public static boolean hideCommunitiesTab() { return false; }
+    public static boolean communitiesTabFlags() { return false; }
+    public static boolean communitiesTabButton() { return false; }
+    public static boolean hideBlazePrompts() { return false; }
+    public static boolean blazePromptFlags() { return false; }
+    public static boolean blazeButtons() { return false; }
+    public static boolean skipReviewPrompts() { return false; }
+    public static boolean reviewPrompt() { return false; }
+    public static boolean hideBlogNotificationReminders() { return false; }
+    public static boolean blogNotificationReminder() { return false; }
+    public static boolean hideGiftMessagePopups() { return false; }
+    public static boolean giftMessagePopup() { return false; }
+    public static boolean lineBetweenPosts() { return false; }
+    public static boolean postLine() { return false; }
+    public static boolean appFont() { return false; }
+    public static boolean fontChoice() { return false; }
+    public static boolean turnOffScreenshotSharing() { return false; }
+    public static boolean screenshotSharingFlags() { return false; }
+    public static boolean disableUpdatePrompts() { return false; }
+    public static boolean updatePromptFlags() { return false; }
+    public static boolean hideSuggestedBlogs() { return false; }
+    public static boolean suggestedBlogCards() { return false; }
+    public static boolean hideSuggestedCommunities() { return false; }
+    public static boolean suggestedCommunityCards() { return false; }
+    public static boolean hideSuggestedTags() { return false; }
+    public static boolean suggestedTagCards() { return false; }
+    public static boolean hideWatchItRows() { return false; }
+    public static boolean watchItRows() { return false; }
+    public static boolean hideFeaturedPosts() { return false; }
+    public static boolean featuredPosts() { return false; }
+    public static boolean hideHashtags() { return false; }
+    public static boolean postTags() { return false; }
+    public static boolean hideFollowButton() { return false; }
+    public static boolean followButton() { return false; }
+    public static boolean tagBlogSearch() { return false; }
+    public static boolean tagBlogLinks() { return false; }
+    public static boolean hideTumblrMart() { return false; }
+    public static boolean premiumDiamond() { return false; }
+    public static boolean tumblrMartButtons() { return false; }
+    public static boolean hideNoteCounts() { return false; }
+    public static boolean noteCounts() { return false; }
+    public static boolean hideLikeButton() { return false; }
+    public static boolean likeButton() { return false; }
+    public static boolean hideReblogButton() { return false; }
+    public static boolean reblogButton() { return false; }
+    public static boolean hideCommentButton() { return false; }
+    public static boolean commentButton() { return false; }
+    public static boolean hideShareButton() { return false; }
+    public static boolean shareButton() { return false; }
+    public static boolean hideSaveButton() { return false; }
+    public static boolean saveButton() { return false; }
+    public static boolean hideUnreadDots() { return false; }
+    public static boolean unreadDots() { return false; }
+    public static boolean hideReblogs() { return false; }
+    public static boolean reblogPosts() { return false; }
+    public static boolean hideOwnReblogs() { return false; }
+    public static boolean ownReblogPosts() { return false; }
+    public static boolean hideReblogsOfYours() { return false; }
+    public static boolean reblogsOfYours() { return false; }
+    public static boolean hideLikedPosts() { return false; }
+    public static boolean likedPosts() { return false; }
+    public static boolean hideVideoPosts() { return false; }
+    public static boolean videoPosts() { return false; }
+    public static boolean hidePhotoPosts() { return false; }
+    public static boolean photoPosts() { return false; }
+    public static boolean hideTextPosts() { return false; }
+    public static boolean textPosts() { return false; }
+    public static boolean hidePostsWithWords() { return false; }
+    public static boolean postWords() { return false; }
+    public static boolean hideFilteredPosts() { return false; }
+    public static boolean filteredPosts() { return false; }
+    public static boolean darkBackground() { return false; }
+    public static boolean themeBackground() { return false; }
+    public static boolean hideExploreTab() { return false; }
+    public static boolean exploreTab() { return false; }
+    public static boolean hideNotificationsTab() { return false; }
+    public static boolean notificationsTab() { return false; }
+    public static boolean reorderTabs() { return false; }
+    public static boolean tabOrder() { return false; }
+    public static boolean fixPushNotifications() { return false; }
+    public static boolean firebaseCertificate() { return false; }
+}
